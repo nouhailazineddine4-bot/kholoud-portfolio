@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kholoud Zein Eddine - Graphic Designer</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #fff;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                  url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1500&q=80") center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      color: #ff6600;
+    }
+
+    .hero h2 {
+      font-size: 1.5rem;
+      margin: 10px 0;
+    }
+
+    .hero p {
+      margin: 15px 0 30px;
+      font-size: 1.1rem;
+    }
+
+    .hero .cta {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #ff6600;
+      color: white;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .hero .cta:hover {
+      background: #e55a00;
+    }
+
+    /* Bio Section */
+    .bio {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .bio h2 {
+      color: #ff6600;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .bio p {
+      font-size: 1.1rem;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    /* Services Section */
+    .services {
+      background: #111;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .services h2 {
+      color: #ff6600;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 25px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .service {
+      background: #222;
+      padding: 25px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .service:hover {
+      background: #333;
+      transform: translateY(-5px);
+    }
+
+    .service h3 {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #ff6600;
+    }
+
+    /* Portfolio Section */
+    .portfolio {
+      text-align: center;
+      margin: 50px auto;
+      padding: 20px;
+    }
+
+    .portfolio h2 {
+      color: #ff6600;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .portfolio-embed {
+      margin-top: 20px;
+      width: 100%;
+    }
+
+    .portfolio-embed iframe {
+      width: 100%;
+      height: 600px;
+      border: none;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(63,69,81,0.16);
+    }
+
+    /* Contact Section */
+    .contact {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .contact h2 {
+      color: #ff6600;
+      margin-bottom: 20px;
+    }
+
+    .contact a {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #ff6600;
+      color: white;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .contact a:hover {
+      background: #e55a00;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .hero h2 {
+        font-size: 1.2rem;
+      }
+      .portfolio-embed iframe {
+        height: 400px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>خلود زين الدين</h1>
+    <h2>Graphic Designer</h2>
+    <p>تحويل الأفكار إلى تصاميم بصرية مؤثرة</p>
+    <a href="#contact" class="cta">تواصل معي</a>
+  </section>
+
+  <!-- Bio -->
+  <section class="bio">
+    <h2>من أنا</h2>
+    <p>
+      أنا خلود زين الدين، مصممة غرافيك شغوفة بالإبداع وتحويل الأفكار إلى تصاميم بصرية مؤثرة. 
+      أقدم خدمات متنوعة تشمل تصميم بوستات السوشيال ميديا، بطاقات العمل والشكر، الشعارات، 
+      الهويات البصرية، بالإضافة إلى أفيشات الأفلام. هدفي هو مساعدة الأفراد والعلامات التجارية 
+      على إبراز هويتهم بشكل احترافي وجذاب.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section class="services">
+    <h2>الخدمات</h2>
+    <div class="service-grid">
+      <div class="service">
+        <span>📱</span>
+        <h3>تصميم بوستات السوشيال ميديا</h3>
+      </div>
+      <div class="service">
+        <span>💌</span>
+        <h3>بطاقات العمل والشكر</h3>
+      </div>
+      <div class="service">
+        <span>🎨</span>
+        <h3>الشعارات</h3>
+      </div>
+      <div class="service">
+        <span>✨</span>
+        <h3>الهويات البصرية</h3>
+      </div>
+      <div class="service">
+        <span>🎬</span>
+        <h3>أفيشات الأفلام</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section class="portfolio">
+    <h2>البورتفوليو</h2>
+    <div class="portfolio-embed">
+      <!-- تضمين Canva مباشرة -->
+      <div style="position: relative; width: 100%; height: 0; padding-top: 56.25%; padding-bottom: 0; box-shadow: 0 2px 8px rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;">
+        <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
+          src="https://www.canva.com/design/DAGx4DAqWTY/JyPjDvwTkWNhOS1bYvKfdg/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+        </iframe>
+      </div>
+      <a href="https://www.canva.com/design/DAGx4DAqWTY/JyPjDvwTkWNhOS1bYvKfdg/view?utm_content=DAGx4DAqWTY&utm_campaign=designshare&utm_medium=embeds&utm_source=link" target="_blank" rel="noopener">
+        Black and Orange Simple Elegant Portfolio Design Graphic Presentation
+      </a> بواسطة zineddine kholoud
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>تواصل معي</h2>
+    <a href="https://www.instagram.com/Kholoud_lioness" target="_blank">
+      حسابي على إنستغرام
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 جميع الحقوق محفوظة - Kholoud Zein Eddine
+  </footer>
+
+</body>
+</html>
